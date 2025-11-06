@@ -1,0 +1,15 @@
+.container {
+  position: relative;
+  border: 2px dashed gray;
+  width: 200px;
+  height: 200px;
+  margin: 20px;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background: salmon;
+  position: absolute;
+  top: 40px;
+  left: 50px;
+}

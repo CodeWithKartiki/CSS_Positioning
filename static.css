@@ -1,0 +1,7 @@
+.box {
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+  border: 2px solid navy;
+  position: static; /* default, even if not written */
+}
